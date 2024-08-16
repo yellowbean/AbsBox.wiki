@@ -13,3 +13,10 @@ First of all, in modern world, it presents flexibility by adapting a Web-Service
 OK, but why not developing a backend engine in Python ? 
 
 Structured finance has so many types and deal arrangements, it's almost impossible to use Python or other dynamic language to implement with few developers.
+
+### Is it trouble some to maintain backend engine & client ?
+
+It might be complex comparing to just one single line of "pip install absbox" in terminal.
+
+But it has been eased by offering a docker image , which is just also a single one line solution to get the engine running ( MacOS / Linux / Windows!). The complexity also yields benefits by separating the backend and client, both components are de-coupled.
+
