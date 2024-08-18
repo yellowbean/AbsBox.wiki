@@ -14,7 +14,7 @@ OK, but why not developing a backend engine in Python ?
 
 Structured finance has so many types and deal arrangements, it's almost impossible to use Python or other dynamic language to implement with few developers.
 
-### Is it trouble some to maintain backend engine & client ?
+### Is it troublesome to maintain backend engine & client ?
 
 It might be complex comparing to just one single line of "pip install absbox" in terminal.
 
